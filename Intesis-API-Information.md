@@ -1,4 +1,6 @@
 # Widgets
+- 1: Power
+- 2: Operating mode (cool, fan, ...)
 - 4: Ambient temperature widget
 - 6: Setpoint temperature control
 - 8: User mode
@@ -13,12 +15,17 @@
 - 27: Operating mode
 - 28; Tank mode
 - 32: Widget Heat 810?
+- 34: Quiet mode on/off
 - 38: Instant power
 - 39: Accumulated power
 - 43: Vane pulse left/right
 - 46: Aquarea consumption
 - 48: Extremes protection
 - 49: Binary input
-
+- 61: Operation mode map for functions supported by this unit in widget 2 (cool, heat, ...)
+- 63: Vane left/right supported modes bitmask for possible modes listed in widget 12.  Bit 0 represents whether "Auto" mode is supported by the unit, for example.
+- 64: Vane up/down supported modes bitmask for possible modes listed in widget 14.  Bit 0 represents whether "Auto" mode is supported by the unit, for example.
+- 65: Quiet mode supported by this unit (0/1)
+- 67: Fan speed configuration map (which speeds are supported and the values that represent them)
 
 ***
